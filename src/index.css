@@ -1,13 +1,128 @@
-body {
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  font-family: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-inline: clamp(1rem, 5vw, 3rem);
+}
+
+h1 {
+  margin: 10px 0;
+}
+
+p, .article-summary, label {
+  line-height: 1.6rem;
+  font-size: 14px;
+}
+
+span {
+  font-size: 12px;
+}
+
+.section-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 30px 0;
+  min-height: calc(100vh - 100px);
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.articles-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.articles-table th,
+.articles-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 15px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.articles-table th {
+  background-color: #035691;
+  color: white;
+}
+
+.title-col { min-width: 120px; width: 25%; }
+.summary-col { min-width: 200px; width: 50%; }
+.readtime-col { min-width: 80px; width: 25%; }
+
+.articles-table td a {
+  text-decoration: none;
+  color: #0077cc;
+}
+
+.articles-table td a:hover {
+  text-decoration: underline;
+}
+
+.align-self {
+  align-self: flex-end;
+}
+
+.per-page-container {
+  align-self: end;
+  margin-bottom: 10px;
+}
+
+.per-page-select {
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #cfd8e3;
+  background-color: #fff;
+  color: #2f3a45;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.per-page-select:hover { border-color: #0077cc; }
+.per-page-select:focus {
+  outline: none;
+  border-color: #035691;
+  box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.15);
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pagination-buttons {
+  padding: 8px;
+  border-radius: 5px;
+  background-color: #2f3a45;
+  color: white;
+}
+
+.pagination-buttons:hover {
+  cursor: pointer;
+}
+
+.pagination-buttons:disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+
+.article-summary {
+  line-height: 1.7rem;
 }
